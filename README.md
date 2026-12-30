@@ -28,7 +28,7 @@ I design verifiable, mathematically grounded engineering systems—uniting exact
 ### Selected Private Quantitative & Systems Platforms
 
 - **QuantHub v2 & Trading Hub:** Portable DuckDB + Python quantitative research and risk-analytics platform featuring heavy-tailed statistical diagnostics, spread-aware execution modeling, walk-forward OOS validation, and deterministic portfolio risk controls.
-- **Real-Time 3D Multibody Digital Twin (MuJoCo):** Deterministic 3D physics simulation platform modeling rigid-body dynamics, trajectory verification, closed-loop control stability, and interactive real-time kinematics for robotics and autonomous systems.
+- **3D Multibody Digital Twin & Biomechanical Physics Simulation Engine (MuJoCo + DiffNeuSim):** Post-capture 3D multibody digital twin built on 3D pose tracking data—reconstructing full digital motion replicas with differentiable musculoskeletal simulation (356 Hill-type muscles with elastic tendons) to estimate joint dynamics and per-muscle forces across running and high-dynamic movement.
 
 ---
 
