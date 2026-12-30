@@ -1,19 +1,19 @@
 # Djamshed Melikov
 
-**Principal AI Systems Architect — Optimization-Driven LLM Routing, Governed AI Systems & High-Reliability Agents.**
+**Principal AI Systems Architect — Optimization-Driven LLM Routing, Inference Efficiency & High-Reliability Agents.**
 
 I build verifiable, mathematically grounded AI developer tools and inference systems—prioritizing real telemetry, exact numerical optimization (LP / MILP / NLP), and reproducible benchmarks over black-box heuristics.
 
 ---
 
-### Flagship Open-Source AI Tools (2026)
+### Flagship Open-Source AI Systems & Inference Tools (2026)
 
 | Repository | Focus | Verified Highlights |
 |---|---|---|
 | **[claude-lp-router](https://github.com/mithridatemelik/claude-lp-router)** | Cache-Aware Model Router & Live Cost Monitor for Claude Code | Preserves `98.7%` prompt prefix cache across `65,118` real turns (`-41.0%` historical, `-75.1%` live Claude Code `2.1.49` A/B); pluggable **LP = Direct NLP ≈ MILP** solver + cloned open-source router benchmark |
 | **[smallest-model-first](https://github.com/mithridatemelik/smallest-model-first)** | Interactive Concentric Observatory & Live Cost Simulator | Visual proof of why verified small-model decomposition beats one-shot frontier runs (`≥95%` certified SLA) — [Live Interactive App](https://mithridatemelik.github.io/books/smallest-model-first/) |
-| **[genai-inference-advisor-real-demo](https://github.com/mithridatemelik/genai-inference-advisor-real-demo)** | Real LLM Inference & Concurrency Advisor | Measures real wall-clock latency, provider token usage, and workload-level concurrency recommendations ([synthetic baseline](https://github.com/mithridatemelik/genai-inference-advisor-demo)) |
-| **[mantis_histopathology](https://github.com/mithridatemelik/mantis_histopathology)** | Agentic Histocartography & Knowledge Graph Pipeline | Parquet-first DAG workflow running multi-agent semantic clustering and structured Knowledge Graph construction |
+| **[genai-inference-advisor-real-demo](https://github.com/mithridatemelik/genai-inference-advisor-real-demo)** | Real LLM Inference & Concurrency Advisor | Measures real wall-clock latency, provider token usage, safety gates, and workload-level concurrency recommendations |
+| **[genai-inference-advisor-demo](https://github.com/mithridatemelik/genai-inference-advisor-demo)** | Synthetic LLM Inference Advisor Baseline | Compares batching, latency, and workload serving trade-offs for LLM inference planning |
 | **[books](https://github.com/mithridatemelik/books)** | Interactive Observatory Hub & Technical Monographs | Hosts live interactive demos, redacted research abstracts, and mathematical verification artifacts |
 
 ---
