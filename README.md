@@ -1,16 +1,16 @@
 # Djamshed Melikov
 
-**Principal AI & Systems Architect — Numerical Optimization (LP / MILP / NLP), Real-Time Autonomous Systems, Physical AI & Quantitative Engineering** · Denver / Boulder, CO
+**Principal AI & Systems Architect — Numerical Optimization (LP / MILP / NLP), Quantitative Trading Systems, Physical AI & Real-Time Control** · Denver / Boulder, CO
 
-I design verifiable, mathematically grounded engineering systems—uniting exact numerical optimization, deterministic low-latency control, and reproducible empirical benchmarks over black-box heuristics.
+I design verifiable, mathematically grounded engineering systems—uniting exact numerical optimization, low-latency deterministic control, heavy-tailed quantitative risk modeling, and reproducible empirical benchmarks over black-box heuristics.
 
 ---
 
 ### Core Engineering Focus
 
 - **Exact Numerical Optimization & AI Inference Systems:** Linear, Mixed-Integer, and Non-Linear Programming (`< 2 ms` deterministic solvers), reliability-constrained model routing, prompt-cache preservation, and real-time latency/concurrency engineering.
+- **Quantitative Trading & Stochastic Risk Platforms:** Portable DuckDB research stacks, fat-tail & non-ergodic risk analytics, spread/execution-cost modeling, out-of-sample walk-forward validation, and deterministic telemetry pipelines.
 - **Physical AI, Robotics & Autonomous Control:** Deterministic real-time control architectures, multibody dynamics, physics-grounded simulation pipelines, and resource-constrained edge execution.
-- **Quantitative & Stochastic Risk Engineering:** Non-ergodic risk analysis, heavy-tailed statistical modeling, out-of-sample validation, and high-throughput telemetry auditing.
 
 ---
 
@@ -22,6 +22,13 @@ I design verifiable, mathematically grounded engineering systems—uniting exact
 | **[smallest-model-first](https://github.com/mithridatemelik/smallest-model-first)** | Reliability-Constrained AI Architecture | Interactive concentric observatory proving why verified step decomposition beats one-shot frontier runs (`≥95%` certified SLA) — [Live App](https://mithridatemelik.github.io/books/smallest-model-first/) |
 | **[genai-inference-advisor-real-demo](https://github.com/mithridatemelik/genai-inference-advisor-real-demo)** | Inference Latency & Concurrency Systems | Measures real wall-clock latency, provider token throughput, safety gates, and workload concurrency trade-offs ([synthetic baseline](https://github.com/mithridatemelik/genai-inference-advisor-demo)) |
 | **[books](https://github.com/mithridatemelik/books)** | Quantitative Risk & Technical Monographs | Hosts live interactive observatories, redacted research abstracts, ergodicity excerpts, and out-of-sample verification artifacts |
+
+---
+
+### Selected Private Quantitative & Systems Platforms
+
+- **Quant Hub / Trading Hub:** Portable DuckDB + Python quantitative research and risk-analytics platform featuring heavy-tailed statistical diagnostics, spread-aware execution modeling, walk-forward OOS validation, and deterministic portfolio risk controls.
+- **Zero-Data-Egress Risk & Control Prototypes:** Local-first verification gateways and real-time deterministic simulation harnesses engineered for strict privacy and sub-millisecond numerical guarantees.
 
 ---
 
