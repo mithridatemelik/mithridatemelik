@@ -1,31 +1,38 @@
 # Djamshed Melikov
 
-**Principal AI Systems Architect — Optimization-Driven LLM Routing, Inference Efficiency & High-Reliability Agents.**
+**Principal AI & Systems Architect — Numerical Optimization (LP / MILP / NLP), Real-Time Autonomous Systems, Physical AI & Quantitative Engineering** · Denver / Boulder, CO
 
-I build verifiable, mathematically grounded AI developer tools and inference systems—prioritizing real telemetry, exact numerical optimization (LP / MILP / NLP), and reproducible benchmarks over black-box heuristics.
+I design verifiable, mathematically grounded engineering systems—uniting exact numerical optimization, deterministic low-latency control, and reproducible empirical benchmarks over black-box heuristics.
 
 ---
 
-### Flagship Open-Source AI Systems & Inference Tools (2026)
+### Core Engineering Focus
 
-| Repository | Focus | Verified Highlights |
+- **Exact Numerical Optimization & AI Inference Systems:** Linear, Mixed-Integer, and Non-Linear Programming (`< 2 ms` deterministic solvers), reliability-constrained model routing, prompt-cache preservation, and real-time latency/concurrency engineering.
+- **Physical AI, Robotics & Autonomous Control:** Deterministic real-time control architectures, multibody dynamics, physics-grounded simulation pipelines, and resource-constrained edge execution.
+- **Quantitative & Stochastic Risk Engineering:** Non-ergodic risk analysis, heavy-tailed statistical modeling, out-of-sample validation, and high-throughput telemetry auditing.
+
+---
+
+### Flagship Open-Source Projects (2026)
+
+| Repository | Domain | Verified Engineering Proof |
 |---|---|---|
-| **[claude-lp-router](https://github.com/mithridatemelik/claude-lp-router)** | Cache-Aware Model Router & Live Cost Monitor for Claude Code | Preserves `98.7%` prompt prefix cache across `65,118` real turns (`-41.0%` historical, `-75.1%` live Claude Code `2.1.49` A/B); pluggable **LP = Direct NLP ≈ MILP** solver + cloned open-source router benchmark |
-| **[smallest-model-first](https://github.com/mithridatemelik/smallest-model-first)** | Interactive Concentric Observatory & Live Cost Simulator | Visual proof of why verified small-model decomposition beats one-shot frontier runs (`≥95%` certified SLA) — [Live Interactive App](https://mithridatemelik.github.io/books/smallest-model-first/) |
-| **[genai-inference-advisor-real-demo](https://github.com/mithridatemelik/genai-inference-advisor-real-demo)** | Real LLM Inference & Concurrency Advisor | Measures real wall-clock latency, provider token usage, safety gates, and workload-level concurrency recommendations |
-| **[genai-inference-advisor-demo](https://github.com/mithridatemelik/genai-inference-advisor-demo)** | Synthetic LLM Inference Advisor Baseline | Compares batching, latency, and workload serving trade-offs for LLM inference planning |
-| **[books](https://github.com/mithridatemelik/books)** | Interactive Observatory Hub & Technical Monographs | Hosts live interactive demos, redacted research abstracts, and mathematical verification artifacts |
+| **[claude-lp-router](https://github.com/mithridatemelik/claude-lp-router)** | Deterministic Optimization & LLM Systems | Preserves `98.7%` prompt prefix cache across `65,118` real turns (`-41.0%` historical, `-75.1%` live Claude Code `2.1.49` A/B); pluggable **LP = Direct NLP ≈ MILP** solver (`< 2 ms`) + cloned open-source router benchmark |
+| **[smallest-model-first](https://github.com/mithridatemelik/smallest-model-first)** | Reliability-Constrained AI Architecture | Interactive concentric observatory proving why verified step decomposition beats one-shot frontier runs (`≥95%` certified SLA) — [Live App](https://mithridatemelik.github.io/books/smallest-model-first/) |
+| **[genai-inference-advisor-real-demo](https://github.com/mithridatemelik/genai-inference-advisor-real-demo)** | Inference Latency & Concurrency Systems | Measures real wall-clock latency, provider token throughput, safety gates, and workload concurrency trade-offs ([synthetic baseline](https://github.com/mithridatemelik/genai-inference-advisor-demo)) |
+| **[books](https://github.com/mithridatemelik/books)** | Quantitative Risk & Technical Monographs | Hosts live interactive observatories, redacted research abstracts, ergodicity excerpts, and out-of-sample verification artifacts |
 
 ---
 
-### Quick Start — Audit Your Own Claude Code Spend (100% Offline)
+### Reproduce the Optimizer & Router Benchmark Locally (100% Offline)
 
 ```bash
 git clone https://github.com/mithridatemelik/claude-lp-router.git
 cd claude-lp-router && pip install -e .
-python3 -m claude_lp_router audit                               # 100% local ~/.claude audit
-python3 benchmarks/compare_open_source_routers.py               # LP vs. MILP vs. NLP & open-source routers
+python3 -m claude_lp_router audit                       # offline telemetry audit (0 data leaves machine)
+python3 benchmarks/compare_open_source_routers.py       # LP vs. MILP vs. direct NLP + open-source routers
 ```
 
-- **Interactive Observatory:** [mithridatemelik.github.io/books/smallest-model-first/](https://mithridatemelik.github.io/books/smallest-model-first/)
-- **Community Benchmarks & Solver Proposals:** [claude-lp-router/issues/1](https://github.com/mithridatemelik/claude-lp-router/issues/1)
+- **Live Observatory:** [mithridatemelik.github.io/books/smallest-model-first/](https://mithridatemelik.github.io/books/smallest-model-first/)
+- **Open Solver & Benchmark Discussion:** [claude-lp-router/issues/1](https://github.com/mithridatemelik/claude-lp-router/issues/1)
